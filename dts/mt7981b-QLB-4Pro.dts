@@ -1,11 +1,11 @@
 /dts-v1/;
 
 / {
-	compatible = "mediatek,mt7981-spim-snand-rfb";
+	compatible = "QLB,4Pro";
 	interrupt-parent = <0x01>;
 	#address-cells = <0x02>;
 	#size-cells = <0x02>;
-	model = "MediaTek MT7981 RFB";
+	model = "QLB-4Pro";
 
 	cpus {
 		#address-cells = <0x01>;
